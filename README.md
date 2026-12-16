@@ -1,9 +1,24 @@
-# AJ · Asistente inteligente
+# AJ · Asistente inteligente de AJVALENZ
 
-Página de presentación de AJ para Windows y FortYours OS, de Sistemas Computacionales AJVALENZ.
+[Visitar la página oficial](https://ajvalenz.cl/aj/) · [Notas de la beta](https://github.com/laliguajpv/asistente-aj/releases/tag/v2.0.0-beta.1) · [Funciones y ediciones](docs/Informe-Capacidades-AJ-Web.md)
 
-Abre `index.html` en un navegador o publica el archivo en `/aj/index.html`. Las imágenes, los estilos y las interacciones están incluidos en el HTML. No requiere instalación ni compilación.
+## Probar AJ Personal · Beta 2.0
 
-El selector de autonomía ilustra cómo responde AJ ante una tarea. La página no controla el equipo. Las imágenes de la interfaz son conceptuales. **Beta en desarrollo.** Todavía no hay instalador disponible. El botón de consulta abre WhatsApp con un mensaje editable.
+| Plataforma | Descarga | Primer uso |
+| --- | --- | --- |
+| Windows 10/11 x64 | [ZIP portátil · 128,3 MB](https://github.com/laliguajpv/asistente-aj/releases/download/v2.0.0-beta.1/AJ-Beta-Windows-x64.zip) | Extrae todo el ZIP y abre AJ.exe dentro de la carpeta. Conserva sus dependencias. |
+| Android 8 o posterior | [APK nativa · 16,1 MB](https://github.com/laliguajpv/asistente-aj/releases/download/v2.0.0-beta.1/AJ.apk) | Instala AJ.apk. En el PC activa Mis dispositivos y vincula el teléfono por QR o código. |
 
-[AJVALENZ](https://ajvalenz.cl/) · [Contacto](https://ajvalenz.cl/contacto.html)
+El ejecutable de Windows no tiene firma digital y muestra la versión interna 1.0.44. La APK 2.0.0-personal está firmada para depuración. Usa datos ficticios y copias de archivos durante las pruebas. Evita introducir contraseñas reales. El teléfono necesita acceso al PC para enviar órdenes.
+
+[Descargar las huellas SHA-256](https://github.com/laliguajpv/asistente-aj/releases/download/v2.0.0-beta.1/SHA256SUMS.txt). Para comparar el archivo descargado en Windows usa Get-FileHash desde PowerShell.
+
+La descarga pública corresponde a Personal. AJ Pro añade rutinas, informes, permisos por rol y auditoría. [Consultar a AJVALENZ](https://ajvalenz.cl/contacto.html).
+
+## Contenido del repositorio
+
+El archivo index.html contiene la presentación, estilos e imágenes. Las láminas son conceptuales y el selector de autonomía es una simulación. Descarga los programas desde Releases. Los ZIP automáticos de GitHub contienen los archivos de este repositorio.
+
+## Fuentes y licencias
+
+AJ parte del proyecto [omarzamurai/dino](https://github.com/omarzamurai/dino). Consulta las [atribuciones y licencias de terceros](THIRD_PARTY_LICENSES.md) y las [referencias técnicas](docs/Fuentes-y-Licencias.md). La identidad visual y la mascota corresponden a AJVALENZ / FortYours OS.
