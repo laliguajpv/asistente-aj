@@ -85,6 +85,12 @@ article:last-child{grid-column:auto}
 #ediciones td{text-align:center}#ediciones th,#ediciones td{padding:13px}
 #ediciones th:not(:first-child){text-align:center}
 @media(max-width:780px){.packages{grid-template-columns:1fr}.package .btn{font-size:15px;padding:12px 15px}#ediciones th,#ediciones td{display:table-cell;font-size:14px;width:auto;padding:10px 4px}.resources{gap:12px 16px}}
+.voicebox{display:grid;grid-template-columns:1fr 1.2fr;gap:28px 5%;align-items:center;padding:clamp(20px,4vw,48px);background:radial-gradient(ellipse at 0% 0%,#115767,transparent 68%),#0c2c3d;color:white;border-radius:28px;box-shadow:0 16px 36px #104b5e22}
+.voicebox p{color:#e1f3f8}.voicebox .label{color:#80f5d6}.voicebox h2{margin-bottom:16px}
+.sound{display:flex;align-items:center;gap:4px;margin-bottom:18px}.sound i{width:4px;background:#63e8d1;border-radius:3px}
+.voiceguide{border-radius:19px;border:1px solid #ffffff40;background:#ffffff0e;padding:clamp(17px,2vw,29px)}.voiceguide h3{margin:0 0 14px}.voiceguide ol{margin:0;padding-left:22px}.voiceguide li{padding-left:4px}.voiceguide li+li{margin-top:12px}.voiceguide li::marker{color:#80f5d6;font-weight:700}.voiceguide b{color:#9ff7e9}
+.voicenote{grid-column:1/-1;border-top:1px solid #ffffff40;padding-top:16px;font-size:15px}
+@media(max-width:850px){.voicebox{grid-template-columns:1fr;gap:20px}.voiceguide{font-size:16px}}
 </style>
 </head>
 <body>
@@ -98,9 +104,9 @@ article:last-child{grid-column:auto}
 <div><a href="https://ajvalenz.cl/os/" class="label">FortYours OS · IA local soberana</a>
 <div class="status">AJ Personal · Beta 2.0 disponible</div>
 <h1>AJ, tu copiloto inteligente en PC y móvil, <em>incluso sin internet.</em></h1>
-<p>Organiza archivos con AJ Rewind, guarda notas por voz y conecta el celular a tu PC. Con un modelo local instalado, puedes conversar sin internet.</p>
+<p>AJ reconoce tu voz. Registra tu huella vocal en el PC para filtrar activaciones de otras personas. Organiza archivos, guarda notas y conecta tu celular.</p>
 <div class="actions"><a href="#descargas" class="btn">Descargar la beta ↓</a><a href="#capacidades" class="btn outline">Ver capacidades</a></div>
-<a class="more" href="#movil">Cómo vincular mi celular ↓</a></div>
+<a class="more" href="#voz">Cómo registrar mi voz ↓</a></div>
 <div class="stage">
 <div class="art" role="img" aria-label="AJ, el cubo de ojos celestes, saluda con la mano"></div>
 <button class="reset" aria-label="Volver al saludo de AJ" title="Volver al saludo">↺</button>
@@ -122,8 +128,21 @@ article:last-child{grid-column:auto}
 <a class="btn" href="https://github.com/laliguajpv/asistente-aj/releases/download/v2.0.0-beta.1/AJ.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Descargar APK de Android</a>
 </div></div>
 <p class="beta"><b>Versión de prueba.</b> Usa copias de tus archivos y datos ficticios. Evita guardar contraseñas reales o realizar operaciones sensibles durante la beta.</p>
-<div class="resources"><a href="https://github.com/laliguajpv/asistente-aj/releases/tag/v2.0.0-beta.1">Notas de la versión ↗</a><a href="https://github.com/laliguajpv/asistente-aj/releases/download/v2.0.0-beta.1/SHA256SUMS.txt">Huellas SHA-256 ↓</a><a href="https://github.com/laliguajpv/asistente-aj/blob/main/THIRD_PARTY_LICENSES.md">Fuentes y licencias ↗</a><a href="#ediciones">Comparar ediciones ↓</a></div>
+<div class="resources"><a href="https://github.com/laliguajpv/asistente-aj/releases/tag/v2.0.0-beta.1">Notas de la versión ↗</a><a href="https://github.com/laliguajpv/asistente-aj/releases/download/v2.0.0-beta.1/SHA256SUMS.txt">Huellas SHA-256 ↓</a><a href="https://github.com/laliguajpv/asistente-aj/blob/main/THIRD_PARTY_LICENSES.md">Fuentes y licencias ↗</a><a href="#ediciones">Comparar ediciones ↓</a><a href="#movil">Vincular celular ↓</a></div>
 </section>
+<section id="voz" aria-labelledby="voz-title">
+<div class="voicebox">
+<div><div class="sound" aria-hidden="true"><i style="height:7px"></i><i style="height:13px"></i><i style="height:23px"></i><i style="height:11px"></i><i style="height:30px"></i><i style="height:42px"></i><i style="height:24px"></i><i style="height:11px"></i><i style="height:18px"></i><i style="height:34px"></i><i style="height:22px"></i><i style="height:8px"></i><i style="height:14px"></i><i style="height:6px"></i></div>
+<div class="label">Reconocimiento de voz del dueño</div>
+<h2 id="voz-title">AJ reconoce tu voz</h2>
+<p>Prueba diciendo «AJ, revisa mi PC». Con el bloqueo activo, AJ compara la voz con la huella guardada en tu equipo. Si no coincide, AJ no se activa al oír su nombre.</p>
+</div>
+<div class="voiceguide"><h3>Cómo registrar tu voz en Windows</h3>
+<ol><li>Al abrir AJ por primera vez, entra en <b>Ajustes → Personal v2</b>.</li>
+<li>En <b>Reconocimiento de Voz del Dueño</b>, pulsa <b>Registrar mi voz (3s)</b> y habla con naturalidad.</li>
+<li>Comprueba que aparezca <b>Bloqueo por voz: ACTIVO</b>. Puedes afinar el reconocimiento con <b>Refinar mi voz</b> o eliminar el registro con <b>Borrar huella</b>.</li></ol></div>
+<p class="voicenote">La huella vocal ayuda a evitar activaciones ajenas. Para pagos y otras operaciones sensibles, confirma siempre los datos en la aplicación oficial del proveedor.</p>
+</div></section>
 <section><div class="label">3 niveles de autonomía</div>
 <h2>Tú decides cuándo actúa AJ</h2>
 <div class="grid modes" role="group" aria-label="Simular un nivel de autonomía">
@@ -135,7 +154,7 @@ article:last-child{grid-column:auto}
 </section>
 <section id="capacidades"><div class="label">Capacidades principales</div><h2>De la voz a la acción</h2>
 <div class="grid">
-<article class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0z M5 10v1a7 7 0 0 0 14 0v-1 M12 18v4 M8 22h8"/></svg><h3>Voz sin conexión</h3><p>Di «AJ» para iniciar una conversación. La huella vocal local ayuda a reducir activaciones de otras personas. No la uses como único método de autenticación.</p></article>
+<article class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0z M5 10v1a7 7 0 0 0 14 0v-1 M12 18v4 M8 22h8"/></svg><h3>Voz sin conexión</h3><p>Di «AJ» para iniciar una conversación. Vosk reconoce la activación en el PC. Puedes registrar tu voz en Ajustes y conversar sin internet con un modelo local instalado.</p></article>
 <article class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z M9 8h6 M9 16h6"/></svg><h3>Isla dinámica</h3><p>Pulsa F1 o Alt + A para mostrar u ocultar AJ sin salir de la aplicación que usas. Consulta tus notas o el temporizador en la isla flotante.</p></article>
 <article class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v14H3z M7 8l3 3-3 3 M13 14h4 M12 18v3 M8 21h8"/></svg><h3>Control del PC</h3><p>Pídele que analice un PDF, una planilla de Excel o una imagen y cree un documento Word. También puede usar PowerShell, CMD, el teclado y el mouse.</p></article>
 <article class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4z M8 3v4 M16 3v4 M4 10h16 M9 15l2 2 4-4"/></svg><h3>Agenda y reuniones</h3><p>Programa tareas recurrentes, guarda notas por carpetas y genera actas a partir del audio de una reunión.</p></article>
@@ -157,7 +176,7 @@ article:last-child{grid-column:auto}
 </div></div></section>
 <section id="ediciones"><div class="glass"><div class="label">Un asistente, dos ediciones</div><h2>Personal y Pro</h2>
 <table aria-label="Comparación de ediciones"><thead><tr><th scope="col">Funciones</th><th scope="col">Personal</th><th scope="col">Pro</th></tr></thead><tbody>
-<tr><th scope="row">Mascota 3D flotante, voz y agenda</th><td>Sí</td><td>Sí</td></tr>
+<tr><th scope="row">Mascota 3D flotante, huella vocal y agenda</th><td>Sí</td><td>Sí</td></tr>
 <tr><th scope="row">Bóveda, memoria y Rewind básico</th><td>Sí</td><td>Sí</td></tr>
 <tr><th scope="row">Android y portal remoto</th><td>Sí</td><td>Sí</td></tr>
 <tr><th scope="row">Rutinas de varios pasos e informes</th><td>—</td><td>Sí</td></tr>

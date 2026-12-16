@@ -15,6 +15,12 @@ El ejecutable de Windows no tiene firma digital y muestra la versión interna 1.
 
 La descarga pública corresponde a Personal. AJ Pro añade rutinas, informes, permisos por rol y auditoría. [Consultar a AJVALENZ](https://ajvalenz.cl/contacto.html).
 
+## Reconocimiento de voz del dueño
+
+En Windows, abre **Ajustes → Personal v2 → Reconocimiento de Voz del Dueño**. Pulsa **Registrar mi voz (3s)** y comprueba que aparezca **Bloqueo por voz: ACTIVO**. Si la voz no coincide con la huella local, AJ rechaza la activación por voz. Esta función no sustituye la confirmación de operaciones sensibles.
+
+[Ver cómo configurar la voz](https://ajvalenz.cl/aj/#voz)
+
 ## Contenido del repositorio
 
 El archivo index.html contiene la presentación, estilos e imágenes. Las láminas son conceptuales y el selector de autonomía es una simulación. Descarga los programas desde Releases. Los ZIP automáticos de GitHub contienen los archivos de este repositorio.
