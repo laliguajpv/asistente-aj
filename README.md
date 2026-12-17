@@ -2,14 +2,16 @@
 
 [Visitar la página oficial](https://ajvalenz.cl/aj/) · [Notas de la beta](https://github.com/laliguajpv/asistente-aj/releases/tag/v2.0.0-beta.2) · [Funciones y ediciones](docs/Informe-Capacidades-AJ-Web.md)
 
-## Probar AJ Personal · Beta 2.0
+## Probar AJ Personal · 2.0.0-beta.2
 
 | Plataforma | Descarga | Primer uso |
 | --- | --- | --- |
-| Windows 10/11 x64 | [ZIP portátil · 128,3 MB](https://github.com/laliguajpv/asistente-aj/releases/download/v2.0.0-beta.1/AJ-Beta-Windows-x64.zip) | Extrae todo el ZIP y abre AJ.exe dentro de la carpeta. Conserva sus dependencias. |
+| Windows 10/11 x64 | [ZIP portátil · 128,3 MB](https://github.com/laliguajpv/asistente-aj/releases/download/v2.0.0-beta.2/AJ-2.0.0-beta.2-Windows-x64-candidata.zip) | Cierra AJ, respalda tus datos, extrae todo el ZIP en una carpeta nueva y abre AJ.exe desde ella. |
 | Android 8 o posterior | [APK firmada · Beta 2 · 8,1 MB](https://github.com/laliguajpv/asistente-aj/releases/download/v2.0.0-beta.2/AJ-2.0.0-beta.2-release.apk) | Instala la APK firmada por AJVALENZ. La conexión al PC requiere HTTPS. |
 
-El ejecutable de Windows no tiene firma digital y muestra la versión interna 1.0.44. Android se actualizó a **2.0.0-beta.2**. Windows conserva el ZIP de la beta anterior. La vinculación con esta APK está pendiente de prueba física. Los enlaces HTTP anteriores pueden fallar. Usa datos ficticios y copias de archivos durante las pruebas. Evita introducir contraseñas reales. El teléfono necesita acceso al PC para enviar órdenes.
+**Windows** incorpora correcciones en el saludo hablado, la detección de silencio y la transcripción local con Vosk. El ejecutable portátil es una versión candidata sin firma digital.
+
+**Android** conserva la APK firmada de la Beta 2. La vinculación con esta APK está pendiente de prueba física. Los enlaces HTTP pueden fallar. Usa datos ficticios y copias de archivos durante las pruebas. Evita introducir contraseñas reales. El teléfono necesita acceso al PC para enviar órdenes.
 
 **Si instalaste la APK de depuración**, la firma cambió. Si Android rechaza la actualización, respalda y verifica tus datos antes de retirar la versión anterior. Después instala la nueva y vuelve a vincular el teléfono.
 

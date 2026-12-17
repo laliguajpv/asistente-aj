@@ -19,6 +19,7 @@ Versiones y licencias verificadas directamente desde los metadatos instalados en
 | :--- | :--- | :--- | :--- |
 | `fastapi` | `0.168.0` | MIT | https://github.com/fastapi/fastapi |
 | `uvicorn` | `0.56.0` | BSD-3-Clause | https://github.com/Kludex/uvicorn |
+| `pydantic` | `2.14.4` | MIT | https://github.com/pydantic/pydantic |
 | `google-genai` | `3.9.0` | Apache-2.0 | https://github.com/googleapis/python-genai |
 | `python-multipart` | `0.0.34` | Apache-2.0 | https://github.com/Kludex/python-multipart |
 | `pywebview` | `6.2.1` | BSD-3-Clause | https://pywebview.flowrl.com/ |

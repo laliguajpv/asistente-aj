@@ -1,0 +1,9 @@
+{
+  "product": "AJ",
+  "channel": "beta",
+  "version": "2.0.0-beta.2",
+  "windowsVersion": "2.0.0.2",
+  "androidVersionCode": 2,
+  "androidVersionName": "2.0.0-beta.2",
+  "mobileApi": "v1"
+}

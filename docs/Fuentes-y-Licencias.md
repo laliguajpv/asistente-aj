@@ -15,7 +15,15 @@
 
 ---
 
-## 2. Fuentes Oficiales de Referencia Técnica
+## 2. Paquetes de la beta 2
+
+[Descargas y notas de la versión](https://github.com/laliguajpv/asistente-aj/releases/tag/v2.0.0-beta.2) · [Huellas SHA-256](beta/SHA256SUMS.txt) · [Versión de los componentes](../VERSION.json)
+
+Windows se distribuye como ZIP portátil. La compilación usa Python, PyInstaller y el frontend construido con Vite. La APK nativa utiliza Kotlin, Jetpack Compose y Gradle Wrapper. Las dependencias de ejecución y sus versiones se detallan en el inventario de terceros.
+
+## 3. Fuentes oficiales de referencia técnica
+
+- **Pydantic:** https://github.com/pydantic/pydantic
 
 - **Google GenAI Python SDK:** https://github.com/googleapis/python-genai
 - **FastAPI:** https://github.com/fastapi/fastapi
