@@ -10,7 +10,7 @@
 - **Componentes principales:**
   - `windows/backend/`: API y núcleo en Python (`FastAPI`, `pywebview`, `google-genai`, `vosk`, `onnxruntime`, `cryptography`, etc.).
   - `windows/frontend/`: Interfaz True Liquid Glass y mascota 3D en `React`, `Three.js`, `Framer Motion` y `Vite`.
-  - `android/`: Cliente nativo Kotlin + Jetpack Compose (`AJ.apk`).
+  - `android/`: Cliente nativo Kotlin + Jetpack Compose (`AJ-2.0.0-beta.2-release.apk`).
   - `docs/`: Documentación técnica, informes gráficos y reportes para web.
 
 ---
